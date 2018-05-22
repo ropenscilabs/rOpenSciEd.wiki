@@ -34,3 +34,7 @@ Please add at least one bullet point under any R educational resource added to d
    * Real data examples
    * Hands-on format
    * Spiral curriculum 
+* [SESYNC cyber lessons](https://cyberhelp.sesync.org/lessons/)
+   * lessons hosted on github
+   * views for instructor/learner (slides, scroll through)
+* [Stanford machine learning class](https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/)
