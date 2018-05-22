@@ -12,8 +12,9 @@ Please add at least one bullet point under any R educational resource added to d
    * Full semester-long sequence (undergrad level, beginner grad level)
    * Real data examples
    * Starts with hands-on
-* [The Carpentries](https://carpentries.org/)
-   * [Teaching programming](http://third-bit.com/teaching/)
+* [The Carpentries](https://carpentries.org/)  
+   * Opportunities to attend live workshops
+* [Teaching programming](http://third-bit.com/teaching/)
 * [OpenIntro](https://www.openintro.org/stat/teachers.php)
 * [R for Data Science](http://r4ds.had.co.nz)
 * [Swirl](http://swirlstats.com/instructors.html)
