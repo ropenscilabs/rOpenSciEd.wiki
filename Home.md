@@ -1,4 +1,4 @@
-Welcome to the ROpenEd wiki!
+Welcome to the rOpenSciEd wiki!
 
 Please add at least one bullet point under any R educational resource added to describe *why* you think this educational resource is good!
 
